@@ -5,8 +5,8 @@
 4. The system shall allow the car to turn left and right. 
 
 ## Non-functional requirements
-1. The system shall stop the car when an obstacle is closer than 10 cm.
 
+1. The system shall stop the car when an obstacle is closer than 10 cm.
 1.1 The system shall use an ultrasonic sensor to determine the distance between the car and obstacle. 
 
 //Not completed 
