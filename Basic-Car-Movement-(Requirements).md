@@ -6,6 +6,7 @@
 
 ## Non-functional requirements
 1. The system shall stop the car when an obstacle is closer than 10 cm.
+
 1.1 The system shall use an ultrasonic sensor to determine the distance between the car and obstacle. 
 
 //Not completed 
