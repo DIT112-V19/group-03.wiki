@@ -7,3 +7,5 @@
 
 1. The voice commands should be recorded through the drivers mobile phone. 
 2. The voice commands should be converted from speech to text.
+
+//Not finished
