@@ -14,6 +14,9 @@
 
 ## Non-functional requirements
 1. The system shall allow the user to steer the car via the application.
+
 2. The system shall allow the car and mobile to be connected via bluetooth.
+
 3. The system shall stop the car when an obstacle is closer than 10 cm.
+
 4. The system shall use an ultrasonic sensor to determine the distance between the car and obstacle.
