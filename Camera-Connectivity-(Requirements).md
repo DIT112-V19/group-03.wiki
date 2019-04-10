@@ -8,7 +8,7 @@
 
 ## Non-Functional Requirements: 
 
-1. The video feed should be established through a GoPro camera.
+1. The video feed should be established through a Raspberry Pi Camera V2.
 
 2. The camera should film what's in front of the car.
 
