@@ -8,8 +8,8 @@
 
 ## Non-functional Requirements:
 
-1. The Raspberry Pi should smoothly connect to the internet. 
+1. The Raspberry Pi should connect to the internet within 20s of starting. 
 
-2. The Raspberry Pi should have a smooth camera feed.
+2. The Raspberry Pi should have at least a 10 fps camera feed.
 
 3. The Raspberry Pi should automatically connect to the internet.
